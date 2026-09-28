@@ -17,6 +17,14 @@
 <p>Hello World!</p>
 <p><a href="tel:+12345678901">+12345678901</a></p>	
 
+<button onclick="window.trueengage.openView('callback')">
+  Schedule Callback
+</button>
+
+<button onclick="window.trueengage.openView('chat')">
+  Chat with us
+</button>
+	
 <script>
   document.addEventListener('trueengage:sdk_initialized', () => {
 	// Adding a custom attribute after the SDK is initialized
